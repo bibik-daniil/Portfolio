@@ -1,0 +1,173 @@
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  align-items: center;
+  margin-top: 60px;
+  margin-bottom: 60px;
+  scroll-margin-top: 104px;
+}
+
+form {
+  padding-left: 32px;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  width: 500px;
+  height: 56px;
+  border-radius: 4px;
+  border: 1.4px solid black;
+  padding: 18px 24px;
+  box-sizing: border-box;
+  font-size: 16px;
+  line-height: 20px;
+  margin-top: 20px;
+}
+
+.help {
+  width: 500px;
+  min-height: 140px;
+  border-radius: 4px;
+  border: 1.4px solid black;
+  padding: 18px 24px;
+  box-sizing: border-box;
+  font-size: 16px;
+  line-height: 20px;
+  margin-top: 20px;
+  resize: none;
+  font-family: inherit;
+}
+
+.buttons {
+  margin: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.buttons button {
+  margin: 0px;
+}
+
+.info {
+  width: 50%;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+}
+
+.info h1 {
+  font-size: 48px;
+  line-height: 56px;
+  margin: 0%;
+}
+
+.info h2 {
+  margin: 16px;
+  font-size: 48px;
+  line-height: 56px;
+  color: white;
+  -webkit-text-stroke: 2px black;
+}
+
+.info p {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #71717a;
+  font-weight: 400;
+}
+
+.specialWithAbout {
+  display: none;
+}
+
+.links {
+  display: flex;
+  width: 100%;
+  margin-left: 24px;
+  gap: 24px;
+}
+
+.linksMobule {
+  display: none;
+}
+
+@media (max-width: 1170px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 0px 16px;
+    box-sizing: border-box;
+  }
+
+  input,
+  .help {
+    width: 100%;
+  }
+
+  form {
+    padding-left: 0px;
+    width: 100%;
+    margin: 20px 0px;
+  }
+
+  .info {
+    width: 100%;
+    margin: 20px 0px;
+  }
+
+  .info h1 {
+    font-size: 28px;
+    line-height: 32px;
+  }
+  .info h2 {
+    font-size: 28px;
+    line-height: 32px;
+    -webkit-text-stroke: 1.5px black;
+    margin: 12px 16px;
+  }
+
+  form button {
+    font-size: 16px;
+    line-height: 20px;
+    height: 48px;
+    width: 139px;
+  }
+
+  .info p {
+    margin: 32px 0px;
+  }
+}
+
+@media (max-width: 442px) {
+  .links {
+    display: none;
+  }
+
+  .linksMobule {
+    display: flex;
+    width: 100%;
+  }
+}
+
+@media (max-width: 344px) {
+  .about {
+    display: none;
+  }
+
+  .specialWithoutAbout {
+    display: none;
+  }
+
+  .specialWithAbout {
+    display: flex;
+  }
+}

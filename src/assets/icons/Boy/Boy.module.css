@@ -1,0 +1,24 @@
+.boy {
+  width: 100%;
+  max-width: 889px;
+  text-align: end;
+}
+
+:global(.boy-is-visible) {
+  animation: animationUp 1800ms ease-out forwards;
+}
+
+@keyframes animationUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  27% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100% {
+    opacity: 1;
+    translatey: translateY(0);
+  }
+}

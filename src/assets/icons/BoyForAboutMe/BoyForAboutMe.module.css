@@ -1,0 +1,12 @@
+.boy {
+  width: 530px;
+  height: 572px;
+}
+
+@media (max-width: 1170px) {
+  .boy {
+    width: 100%;
+    max-width: 530px;
+    height: 100%;
+  }
+}

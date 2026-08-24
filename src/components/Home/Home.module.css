@@ -1,0 +1,156 @@
+.home {
+  display: flex;
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  flex-direction: column;
+  margin-bottom: 60px;
+  margin-top: 164px;
+  scroll-margin-top: 164px;
+}
+
+.info {
+  display: flex;
+}
+
+.text {
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  margin-top: 50px;
+  margin-left: 32px;
+  width: 600px;
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+.picture {
+  display: flex;
+  width: 889px;
+  justify-content: end;
+  margin-left: -186px;
+  margin-right: 32px;
+}
+
+.text span {
+  text-align: start;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+.name {
+  font-weight: 900;
+}
+
+.text p {
+  display: flex;
+}
+
+.developer {
+  color: white;
+  -webkit-text-stroke: 2px black;
+}
+
+.links {
+  display: flex;
+  width: 55%;
+  justify-content: start;
+  margin-top: -2%;
+  margin-bottom: 2%;
+  margin-left: 32px;
+}
+
+.aboutMe {
+  font-size: 16px;
+  line-height: 24px;
+  color: #71717a;
+  margin-bottom: 20px;
+}
+
+.textMobule {
+  display: none;
+}
+
+@keyframes animationUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1170px) {
+  .textMobule {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .text {
+    display: none;
+  }
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .picture {
+    display: flex;
+    width: calc(100% - 32px);
+    margin: 0px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 60px;
+    margin-top: 112px;
+    scroll-margin-top: 112px;
+  }
+
+  .textMobule {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0px 16px;
+    box-sizing: border-box;
+    margin-top: 48px;
+  }
+
+  .textMobule span {
+    text-align: start;
+    font-size: 28px;
+    line-height: 32px;
+    font-weight: 400;
+  }
+
+  .textMobule .name {
+    font-weight: 900;
+  }
+
+  .textMobule .developer {
+    font-size: 28px;
+    line-height: 32px;
+    font-weight: 900;
+    -webkit-text-stroke: 1.5px black;
+  }
+
+  .links {
+    width: 100%;
+    margin: 0%;
+    display: flex;
+    justify-content: start;
+    margin-top: 32px;
+    padding-left: 16px;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,60 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  color: white;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1280px;
+}
+
+.linkFigma {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding-right: 32px;
+  gap: 12px;
+}
+
+.linkFigma p {
+  margin: 0;
+  text-align: end;
+  font-size: 16px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 24px;
+  gap: 12px;
+}
+
+@media (max-width: 1170px) {
+  .logo {
+    padding-left: 8px;
+    gap: 8px;
+    margin-right: 32px;
+  }
+
+  .logo h5 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .linkFigma {
+    padding-right: 16px;
+  }
+
+  .linkFigma p {
+    font-size: 12px;
+    line-height: 20px;
+  }
+}

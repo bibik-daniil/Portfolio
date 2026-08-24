@@ -1,0 +1,102 @@
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  scroll-margin-top: 104px;
+  margin-bottom: 60px;
+  margin-top: 60px;
+  padding: 0px 32px;
+  box-sizing: border-box;
+}
+
+.container h1 {
+  display: flex;
+  align-items: center;
+  margin: 20px;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 56px;
+}
+
+.container h2 {
+  margin: 0;
+  font-size: 48px;
+  margin-left: 16px;
+  font-weight: 900;
+  line-height: 56px;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(303px, 5fr));
+  gap: 29px;
+  margin: 40px 0px;
+  animation: animationUp1 1800ms ease-out forwards;
+  width: 100%;
+  padding: 0px 24px;
+  box-sizing: border-box;
+}
+
+.testimonials div {
+  min-width: 303px;
+  aspect-ratio: 929648241 / 1000000000;
+  display: flex;
+  justify-content: center;
+  box-shadow:
+    0px 6px 8px -6px rgba(24, 39, 75, 0.12),
+    0px 8px 16px -6px rgba(24, 39, 75, 0.08);
+  border-radius: 20px;
+  padding: 40px 40px;
+  box-sizing: border-box;
+}
+
+.black {
+  background-color: black;
+  color: white;
+}
+
+.title {
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+:global(.is-visible) {
+  animation: animationUp 1300ms ease-out forwards;
+}
+
+@keyframes animationUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1170px) {
+  .container {
+    padding: 0px 16px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+  }
+
+  .testimonials {
+    padding: 0px;
+    margin: 20px 0px;
+  }
+
+  .container h1 {
+    font-size: 28px;
+    line-height: 32px;
+  }
+
+  .container h2 {
+    font-size: 28px;
+    line-height: 32px;
+  }
+}
